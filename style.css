@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0d1117;
+  color: white;
+}
+
+header {
+  background: #161b22;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.hero {
+  text-align: center;
+  padding: 60px;
+}
+
+.market {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.coin {
+  background: #161b22;
+  padding: 20px;
+  border-radius: 10px;
+  width: 180px;
+  text-align: center;
+}
+
+.chart-section {
+  padding: 30px;
+  text-align: center;
+}
+
+.chart {
+  height: 350px;
+  background: #161b22;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.trade-box {
+  text-align: center;
+  padding: 40px;
+}
+
+input {
+  padding: 10px;
+  width: 200px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.buy {
+  background: green;
+  color: white;
+}
+
+.sell {
+  background: red;
+  color: white;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+}
